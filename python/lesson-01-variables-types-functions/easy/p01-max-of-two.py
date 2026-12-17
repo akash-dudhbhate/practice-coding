@@ -32,3 +32,19 @@ CHECK: python3 check.py easy/p01
 
 # === WRITE YOUR CODE BELOW ===
 # TODO: Write your solution from scratch.
+input_a : int = int(input("Enter first number: "))
+input_b : int = int(input("Enter second number: "))
+
+def greater_of_two(a:int , b:int) -> int:
+  try:
+     if a> b:
+        print(f"{a} is greater than {b}")
+        return a
+        
+     elif b > a:
+          print(f"{b} is greater than {a}")
+          return b   
+  except Exception as e:
+     print(e)
+
+greater_of_two(input_a, input_b)
